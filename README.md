@@ -131,5 +131,15 @@ Contributions are welcome! Please follow these guidelines:
 - Write descriptions that help AI agents know when to use the skill
 - Use consistent formatting and structure
 - Group related information with clear headings
+
+## License
+
+This project is open source and available under the MIT License.
+
+## Additional Resources
+
+- [OpenCode Documentation](https://opencode.ai) - Official OpenCode documentation
+- [SKILLS_GUIDE.md](SKILLS_GUIDE.md) - Comprehensive skills usage guide (Chinese)
+- [@opencode-ai/sdk](https://www.npmjs.com/package/@opencode-ai/sdk) - OpenCode SDK package
 ```
 - **Documentation Generation**: Built-in skill for automatic README creation
