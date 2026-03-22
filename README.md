@@ -63,4 +63,21 @@ Available skills are shown in the agent's tool descriptions:
   </skill>
 </available_skills>
 ```
+
+## Project Structure
+
+```
+demo_project/
+├── .git/                      # Git repository
+├── .opencode/                 # OpenCode configuration
+│   ├── skills/               # Custom skills
+│   │   └── generate-readme/  # Generate README skill
+│   │       └── SKILL.md
+│   ├── node_modules/         # Dependencies
+│   ├── package.json          # Project dependencies
+│   ├── bun.lock              # Lock file
+│   └── .gitignore            # Git ignore rules
+├── SKILLS_GUIDE.md           # Skills usage guide (Chinese)
+└── README.md                 # This file
+```
 - **Documentation Generation**: Built-in skill for automatic README creation
