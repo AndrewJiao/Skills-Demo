@@ -79,5 +79,28 @@ demo_project/
 │   └── .gitignore            # Git ignore rules
 ├── SKILLS_GUIDE.md           # Skills usage guide (Chinese)
 └── README.md                 # This file
+
+## Development
+
+### Setup
+
+Skills follow a standardized directory structure at `.opencode/skills/<name>/SKILL.md`:
+
+```bash
+# Create a new skill
+mkdir -p .opencode/skills/my-skill
+
+# Edit the SKILL.md file
+cat > .opencode/skills/my-skill/SKILL.md << 'EOF'
+---
+name: my-skill
+description: Description of what this skill does
+---
+
+## What I Do
+
+Describe your skill's functionality here.
+EOF
+```
 ```
 - **Documentation Generation**: Built-in skill for automatic README creation
