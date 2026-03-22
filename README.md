@@ -21,4 +21,27 @@ This repository serves as a practical example of how to use and configure OpenCo
 - **Validation**: Zod (v3, v4, mini variants)
 - **Documentation Format**: Markdown with YAML frontmatter
 - **Skill Framework**: OpenCode Agent Skills SDK
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js v16+ or Bun v1.0+
+- Git
+- OpenCode CLI (latest version recommended)
+
+### Installation
+
+1. Clone the repository:
+```bash
+git clone <repository-url>
+cd demo_project
+```
+
+2. Install dependencies:
+```bash
+bun install
+# or
+npm install
+```
 - **Documentation Generation**: Built-in skill for automatic README creation
