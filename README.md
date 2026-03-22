@@ -44,4 +44,23 @@ bun install
 # or
 npm install
 ```
+
+### Usage
+
+Skills are loaded using the `skill` tool in OpenCode:
+
+```javascript
+skill({ name: "generate-readme" })
+```
+
+Available skills are shown in the agent's tool descriptions:
+
+```
+<available_skills>
+  <skill>
+    <name>generate-readme</name>
+    <description>Analyze project structure and generate comprehensive README.md</description>
+  </skill>
+</available_skills>
+```
 - **Documentation Generation**: Built-in skill for automatic README creation
