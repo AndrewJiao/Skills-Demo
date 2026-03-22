@@ -113,5 +113,23 @@ Since this is a documentation project, no build scripts are required. The main o
 | `npm install` | Install dependencies using npm |
 | `bun update` | Update dependencies |
 | `bun run <script>` | Run package scripts (if defined) |
+
+## Contributing
+
+Contributions are welcome! Please follow these guidelines:
+
+1. **Fork the repository** and create your feature branch
+2. **Follow naming conventions**: Skill names must match `/^[a-z0-9]+(-[a-z0-9]+)*$/`
+3. **Use YAML frontmatter**: Every SKILL.md must include `name` and `description`
+4. **Be descriptive**: Write clear, detailed skill descriptions
+5. **Add examples**: Include usage examples where appropriate
+6. **Test your skill**: Verify it loads correctly in OpenCode
+
+### Skill Best Practices
+
+- Keep skills focused on a single responsibility
+- Write descriptions that help AI agents know when to use the skill
+- Use consistent formatting and structure
+- Group related information with clear headings
 ```
 - **Documentation Generation**: Built-in skill for automatic README creation
