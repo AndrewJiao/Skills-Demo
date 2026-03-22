@@ -102,5 +102,16 @@ description: Description of what this skill does
 Describe your skill's functionality here.
 EOF
 ```
+
+### Commands
+
+Since this is a documentation project, no build scripts are required. The main operations are package management:
+
+| Command | Description |
+|---------|-------------|
+| `bun install` | Install dependencies using Bun |
+| `npm install` | Install dependencies using npm |
+| `bun update` | Update dependencies |
+| `bun run <script>` | Run package scripts (if defined) |
 ```
 - **Documentation Generation**: Built-in skill for automatic README creation
